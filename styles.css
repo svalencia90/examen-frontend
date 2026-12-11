@@ -1,0 +1,31 @@
+
+/* 1. Paleta de colores */
+:root {
+
+  --fondo:       #F5F7FA;   /* fondo general */
+  --blanco:      #FFFFFF;
+  --texto:       #1F2937;   /* texto principal */
+  --gris:        #6B7280;   /* texto secundario */
+  --sombra: 0 2px 5px rgba(0,0,0,0.08);
+  --ancho-max: 1150px; /* Un poco menos del valor standar que es 1200px */
+}
+
+/* 2. Reset básico */
+*,
+*::before,
+*::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+
+/* 3. Body */
+
+body {
+    font-family: "Montserrat", Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* 4. El main absorbe todo el espacio sobrante, empujando el footer abajo */
+main {
+  flex: 1;
+}
