@@ -201,6 +201,26 @@ th, td {
   border-bottom: 1px solid var(--gris);
 }   
 
+/* Contenedor de las tarjetas de productos */
+.titulo-productos {
+  text-align: center;
+  margin-top: 2rem;
+  color: var(--primario);
+}
+
+.productos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.productos img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
 
 .pie {
   display: grid;
