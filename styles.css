@@ -11,7 +11,6 @@
   --texto:       #212121 ;   /* texto principal */
   --acento:     #ffff00;  /* acento */
   --gris:        #6B7280;   /* texto secundario */
-  --sombra: 0 2px 5px rgba(0,0,0,0.08);
   --ancho-max: 1150px; /* Un poco menos del valor standar que es 1200px */
 }
 
@@ -107,31 +106,30 @@ body {
 
 /* Configuración general del main */
 .main {
+  flex: 1;
   display: flex;
   flex-direction: column;
-  width: 100%;
-  max-width: var(--ancho);
-  margin: 0 auto;
-  padding: 2rem 1rem;
-  min-height: 60vh;
-  gap: 2rem;
+  align-items: center;
+  padding: 2em;
+  max-width: var(--ancho-max);
+  margin: auto;
 }
 
 
 /* Banner de bienvenida (hero) */
 
 .hero {
-  display: flex;
-  overflow: hidden;
-  border-radius: 12px;
-  justify-content: center;
+  position: relative;
+  text-align: center;
+  margin-bottom: 2rem;
 }
 
 .hero img {
-  width: 50%;
+  width: 100%;
   height: auto;
-  object-fit: cover;
-  position: relative; 
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+  
 }
 
 .hero h2 {
@@ -184,7 +182,20 @@ color: var(--fondo);
 }
 
 
-table {
+.servicios {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+}
+
+.titulo-servicio {
+    font-size: 1.25rem;
+    color: var(--primario);
+    margin-bottom: 0.5rem;
+}
+
+.tabla-servicios {
   width: 100%;
   border-collapse: collapse;
   margin-top: 1rem;
@@ -220,6 +231,12 @@ th, td {
   height: 200px;
   object-fit: cover;
   border-radius: 8px;
+}
+
+.precio {
+  color: var(--primario);
+  font-weight: bold;
+  margin-top: 0.5rem;
 }
 
 .pie {
