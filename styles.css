@@ -152,6 +152,39 @@ color: var(--fondo);
   margin: 1.5rem;
   color: var(--primario);
 }
+
+
+/* Sección de servicios destacados */
+
+.tarjetas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+}
+
+
+.tarjeta {
+    background-color: var(--blanco);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--sombra)
+}
+
+/* Estilo de la imagen de cada tarjeta */
+.tarjeta-img {
+    object-fit: cover;
+    display: block;
+    width: 100%;
+    height: 240px;
+}
+
+/* Información de cada servicio */
+.tarjeta-info {
+    padding: 1em;
+}
+
+
+
 .pie {
   display: grid;
   background-color: var(--primario);
@@ -165,3 +198,19 @@ color: var(--fondo);
 }
 
 
+/* TABLETS (Pantallas de 768px o más) */
+@media (min-width: 768px) {
+  .cuadricula-tarjetas {
+    /* Cambiamos a 2 columnas iguales */
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+/* COMPUTADORAS (Pantallas de 1024px o más) */
+@media (min-width: 1024px) {
+  .cuadricula-tarjetas {
+    /* Cambiamos a 3 columnas iguales */
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
