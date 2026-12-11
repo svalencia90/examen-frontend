@@ -105,10 +105,18 @@ body {
 }
 
 
-/* El main absorbe todo el espacio sobrante, empujando el footer abajo */
+/* Configuración general del main */
 .main {
-  flex: 1;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: var(--ancho);
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  min-height: 60vh;
+  gap: 2rem;
 }
+
 
 /* Banner de bienvenida (hero) */
 
@@ -129,12 +137,21 @@ body {
 .hero h2 {
 position: absolute;
 top: 50%;
-left: 60%;
+left: 56%;
 transform: translate(-50%, -50%);
 font-size: 2rem;
+color: var(--fondo);
 }
 
+.video {
+  align-items: center;
+  justify-items: center;
+}
 
+.video h2 {
+  margin: 1.5rem;
+  color: var(--primario);
+}
 .pie {
   display: grid;
   background-color: var(--primario);
