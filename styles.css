@@ -3,15 +3,15 @@
 :root {
   
   --primario:   #0D47A1; /* Header y footer */
-  --navbar: #0B1F3A;   /* fondo del navbar */
-  --secundario: #1E88E5;   /* botones yu banners */
-  --azul-hover:  #1565C0;
-  --fondo:       #F5F7FA;   /* fondo general */
-  --blanco:      #FFFFFF;
-  --texto:       #212121 ;   /* texto principal */
-  --acento:     #ffff00;  /* acento */
-  --gris:        #6B7280;   /* texto secundario */
-  --ancho-max: 1150px; /* Un poco menos del valor standar que es 1200px */
+  --navbar: #0B1F3A; /* fondo del navbar */
+  --secundario: #1E88E5; /* botones yu banners */
+  --azul-hover:  #1565C0; /* color hover botones */
+  --fondo:       #F5F7FA; /* fondo general */
+  --blanco:      #FFFFFF; 
+  --texto:       #212121; /* texto principal */
+  --acento:     #ffff00; /* acento */
+  --gris:        #6B7280; /* texto secundario */
+  --ancho-max: 1150px; /* un poco menos del valor standar que es 1200px */
 }
 
 /* Reset básico */
@@ -19,9 +19,7 @@
 *::before,
 *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-
-/* Body */
-
+/* Estilos generales del Body */
 body {
     font-family: "Montserrat", Arial, Helvetica, sans-serif;
     display: flex;
@@ -29,6 +27,7 @@ body {
     min-height: 100vh;
     background-color: var(--fondo);
 }
+
 
 /* Contenido del header */
 .header {
@@ -51,7 +50,7 @@ body {
 
 
 /* Botones de inicio de sesión y registrarse */
-.header-btn {
+.header-botones {
   display: flex;
   gap: 1.5rem;
 }
@@ -60,33 +59,37 @@ body {
   border-radius: 12px;
   font-family: inherit;
   padding: 1em 1.5em;
+  cursor: pointer;
 }
 
-
-.btn-login {
+.btn-iniciar {
   background-color: transparent;
   color: var(--blanco);
   border: solid 1px var(--blanco);
 }
 
-.btn-login:hover {
+.btn-iniciar:hover {
   background-color: var(--navbar);
   border: transparent;
 }
 
-.btn-sign {
+.btn-registrarse {
   background-color: var(--blanco);
   color: var(--primario);
   border: transparent;
 }
 
-.btn-sign:hover{
+.btn-registrarse:hover{
   background-color: var(--azul-hover);
   color: var(--blanco);
   border: solid 2px var(--navbar);
 }
 
+
 /* Barra de navegación */
+.navbar {
+  position: static;
+}
 
 .navbar ul {
   display: flex;
@@ -101,12 +104,20 @@ body {
 .navbar a {
    text-decoration: none;
    color: var(--blanco);
+   padding: 1em;
 }
 
+.navbar a:hover {
+  background-color: var(--azul-hover);
+}
+
+.navbar a.activo {
+  background-color: var(--secundario);                 
+}
 
 /* Configuración general del main */
 .main {
-  flex: 1;
+  flex-grow: 1; /* Permite que el main ocupe el espacio disponible */
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -115,73 +126,74 @@ body {
   margin: auto;
 }
 
-
 /* Banner de bienvenida (hero) */
-
 .hero {
   position: relative;
   text-align: center;
+  margin-top: 1.5rem;
   margin-bottom: 2rem;
 }
 
-.hero img {
+.hero-img {
   width: 100%;
   height: auto;
   border-radius: 8px;
   box-shadow: 0 2px 5px rgba(0,0,0,0.08);
-  
 }
 
-.hero h2 {
-position: absolute;
-top: 50%;
-left: 56%;
-transform: translate(-50%, -50%);
-font-size: 2rem;
-color: var(--fondo);
+/* Texto sobre la imagen */
+.hero-texto {
+  position: absolute;
+  top: 50%;
+  left: 55%;
+  transform: translate(-50%, -50%);
+  color: var(--blanco);
+  font-size: 2rem;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.5);
 }
 
-.video {
+/* Sección con video */
+.video-contenedor {
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-items: center;
+  margin-bottom: 2rem;
 }
 
-.video h2 {
-  margin: 1.5rem;
+.video-iframe {
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+
+/* Estilo de los subtítulos */
+.subtitulo {
+  margin-bottom: 1.5rem;
   color: var(--primario);
+  text-align: center;
+}
+
+/* Configuración de los contenedores de las tarjetas */
+.tarjeta-contenedor {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin-bottom: 4rem;
+  padding: 0 2rem;
+}
+
+/* Estilos para las imágenes de las tarjetas */
+.tarjeta img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+  object-position: top;
 }
 
 
-/* Sección de servicios destacados */
-
-.tarjetas-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 1rem;
-}
-
-
-.tarjeta {
-    background-color: var(--blanco);
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: var(--sombra)
-}
-
-/* Estilo de la imagen de cada tarjeta */
-.tarjeta-img {
-    object-fit: cover;
-    display: block;
-    width: 100%;
-    height: 240px;
-}
-
-/* Información de cada servicio */
-.tarjeta-info {
-    padding: 1em;
-}
-
-
+/* Página Servicios */
+/* Contenedor de la Tabla */
 .servicios {
     display: flex;
     flex-direction: column;
@@ -189,48 +201,44 @@ color: var(--fondo);
     padding: 2rem;
 }
 
-.titulo-servicio {
-    font-size: 1.25rem;
+.titulo-pagina {
     color: var(--primario);
-    margin-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
 }
 
+/* Estilos de la tabla */
 .tabla-servicios {
   width: 100%;
   border-collapse: collapse;
-  margin-top: 1rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
 }
 
+/* Encabezado de la tabla */
 thead {
   background-color: var(--primario);
   color: var(--blanco);
 }
 
+/* Estilos de las celdas de la tabla */
 th, td {
   padding: 0.75rem;
   text-align: left;
   border-bottom: 1px solid var(--gris);
 }   
 
-/* Contenedor de las tarjetas de productos */
-.titulo-productos {
-  text-align: center;
-  margin-top: 2rem;
-  color: var(--primario);
-}
-
-.productos {
+/* Página Productos */
+.tarjetas-productos {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 1rem;
-  padding: 2rem;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2em;
+  margin: 2rem auto;
 }
 
-.productos img {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
-  border-radius: 8px;
+.producto-info {
+  color: var(--gris);
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
 }
 
 .precio {
@@ -239,56 +247,217 @@ th, td {
   margin-top: 0.5rem;
 }
 
-
+/* Página Nosotros */
 .nosotros {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 2rem;
+  margin: 2rem 0;
 }
 
 .nosotros-tarjeta {
   max-width: 800px;
   text-align: center;
-  margin-bottom: 2rem;
+  margin: 1.5rem 0;
+  padding: 2em;
   background-color: var(--blanco);
-  padding: 1.5em;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
   border-radius: 12px;
 }
 
+.nosotros-tarjeta p {
+  color: var(--texto);
+  line-height: 1.6;
+  margin-top: 1rem;
+  text-align: left;
+}
+
 .titulo-nosotros {
-  font-size: 1.5rem;
+  font-size: 1.25rem;
   color: var(--primario);
   margin-bottom: 1rem;
 }
 
-.pie {
+
+/* Página Contacto */
+
+.contacto-contenedor {
   display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: start; /* Alinea los elementos al inicio del contenedor */
+  gap: 4rem;
+  margin: 4rem 0;
+}
+
+.contacto-info {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  background-color: var(--primario);
+  color: var(--blanco);
+  padding: 2em;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  line-height: 1.5;
+}
+
+.contacto-subtitulo {
+  margin-bottom: 1.5rem;
+}
+
+address {
+  margin-bottom: 1rem;
+}
+
+.acento {
+  color: var(--acento);
+  text-decoration: none;
+}
+
+.formulario-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 600px;
+  width: 100%;
+  background-color: var(--blanco);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+label {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: var(--texto);
+}
+
+input, select, textarea {
+  padding: 0.75rem;
+  border: 1px solid var(--gris);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  background-color: var(--fondo);
+}
+
+textarea {
+  resize: vertical; /* Permite redimensionar verticalmente */
+  min-height: 100px;
+}
+
+.botones-contacto {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+  justify-content: space-between;
+}
+
+.btn-enviar {
+  background-color: var(--primario);
+  color: var(--blanco);
+  border: transparent;
+  padding: 1em 2em;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%; 
+}
+
+.btn-enviar:hover {
+  background-color: var(--azul-hover);
+}
+
+.btn-reset {
+  background-color: var(--gris);
+  color: var(--blanco);
+  border: transparent;
+  padding: 1em 2em;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%; 
+}
+
+.btn-reset:hover {
+  background-color: var(--secundario);
+}
+
+/* Footer */
+.pie {
   background-color: var(--primario);
   color: var(--blanco);
   padding: 2em;
   font-size: 0.85rem;
+  margin-top: auto; /* Empuja el footer hacia abajo */
 }
 
-.pie-contacto h3 {
-  margin-bottom: 1rem;
+.pie-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.pie-derechos {
+  text-align: center;
+  margin-top: 1rem;
+  color: var(--blanco);
 }
 
 
-/* TABLETS (Pantallas de 768px o más) */
-@media (min-width: 768px) {
-  .cuadricula-tarjetas {
-    /* Cambiamos a 2 columnas iguales */
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1.5rem;
+/* Media Queries */
+/* Tablets (Pantallas de 768px o más) */
+@media (max-width: 768px) {
+
+  .tarjeta-contenedor {
+    grid-template-columns: repeat(2, 1fr); /* Dos columnas en pantallas medianas */
+  }
+ 
+  .tarjetas-productos {
+    grid-template-columns: repeat(2, 1fr); /* Dos columnas en pantallas medianas */
+  }
+
+  .contacto-contenedor {
+    grid-template-columns: 1fr; /* Una sola columna */
+    gap: 2rem; /* Menor espacio entre elementos */
+  }
+
+  .hero-texto {
+    font-size: 1.5rem; /* Texto más pequeño en pantallas más pequeñas */
+    left: 50%; /* Centrar el texto horizontalmente */
   }
 }
 
-/* COMPUTADORAS (Pantallas de 1024px o más) */
-@media (min-width: 1024px) {
-  .cuadricula-tarjetas {
-    /* Cambiamos a 3 columnas iguales */
-    grid-template-columns: repeat(3, 1fr);
+/* Móviles (Pantallas de 480px o más) */
+@media (max-width: 480px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header-botones {
+    margin-top: 1rem;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .hero-texto {
+    font-size: 1.2rem; /* Texto aún más pequeño en pantallas muy pequeñas */
+    left: 50%; /* Centrar el texto horizontalmente */
+  }
+
+  .tarjeta-contenedor {
+    grid-template-columns: 1fr; /* Una sola columna en pantallas pequeñas */
+  }
+
+  .tarjetas-productos {
+    grid-template-columns: 1fr; /* Una sola columna en pantallas pequeñas */
+  }
+
+  .contacto-contenedor {
+    grid-template-columns: 1fr; /* Una sola columna en pantallas pequeñas */
+    gap: 1rem; /* Menor espacio entre elementos */
   }
 }
