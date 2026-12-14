@@ -20,31 +20,31 @@ Proyecto de la Evidencia final Frontend 1 - Examen HTML5 y CSS3 (Análisis y Des
 tecnofix-examen/
 ├── index.html        Inicio:banner, destacados y video
 ├── servicios.html    Tabla de servicios y precios (5 servicios)
-├── productos.html    Tarjetas de productos (6)
+├── productos.html    Tarjetas de productos (6 tarjetas)
 ├── nosotros.html     Quiénes somos, misión y visión
 ├── contacto.html     Datos del taller y formulario
 ├── css/
 │   └── estilos.css   Única hoja de estilos
 ├── assets/
-│   ├── img1.jpg      Imágenes de productos
-│   ├── img2.jpg
-│   ├── img3.jpg
-│   └── promocion.mp4 Video promocional
+│   ├── panoramica.jpg          Panorámica banner
+│   ├── productos.jpg           Imagen de productos tecnológicos
+│   ├── realidad-virtual.jpg    Imagen de gafas de Realidad Virtual
+│   └── sonido.jpg              Imagen de audífonos
 └── readme.md
-
-
 
 ## Vistas
 
 | Vista    | Archivo          | Contenido                                          |
 |----------|------------------|----------------------------------------------------|
-| Inicio   | index.html     | Banner, productos destacados y video con controles |
-| Nosotros | nosotros.html  | Quiénes somos, misión y visión                     |
-| Productos| productos.html | 6 productos en tarjetas con botón "Pedir"          |
-| Servicios| servicios.html | Tabla con tipo de equipo, tiempo y precio          |
-| Contacto | contacto.html  | address y formulario con validaciones HTML5      |
+| Inicio   | index.html     | Banner, video con controles y servicios destacados   |
+| Servicios| servicios.html | Tabla con tipo de equipo, tiempo y precio            |
+| Productos| productos.html | 6 productos en tarjetas con botón "Pedir"            |
+| Nosotros | nosotros.html  | Quiénes somos, misión y visión                       |
+| Contacto | contacto.html  | address y formulario con validaciones HTML5          |
 
+     
 Todas las vistas comparten header, nav estático, main y footer. La vista actual se resalta en el menú.
+
 
 ## Paleta de colores
 
@@ -52,15 +52,15 @@ Definida como variables en :root, siempre en hexadecimal.
 
 | Variable       | Color     | Uso                                  |
 |----------------|-----------|--------------------------------------|
-|--primario:     | #0D47A1   |Header y footer
-|--navbar:       | #0B1F3A       |Fondo del navbar
-|--secundario:   | #1E88E5   |Botones y banners
-|--azul-hover:   | #1565C0
-|--fondo:        | #F5F7FA   /* fondo general */
-|--blanco:       | #FFFFFF
-|--texto:        | #212121   /* texto principal */
-|--acento:       | #ffff00  /* acento */
-|--gris:         | #6B7280   /* texto secundario */
+|--primario:     | #0D47A1 |Header y footer
+|--navbar:       | #0B1F3A |Fondo del navbar
+|--secundario:   | #1E88E5 |Botones y banners
+|--azul-hover:   | #1565C0 |Color hover botones
+|--fondo:        | #F5F7FA |Fondo general 
+|--blanco:       | #FFFFFF |Texto fondos oscuros
+|--texto:        | #212121 |Texto fondos claros
+|--acento:       | #ffff00 |Acento
+|--gris:         | #6B7280 |Texto secundario
 
 
 ## Cumplimiento de requisitos
@@ -74,12 +74,9 @@ Definida como variables en :root, siempre en hexadecimal.
 - *RNF08:* publicado en GitHub Pages
 - *RNF09:* código indentado, comentado por secciones y organizado en carpetas
 
-## Cómo ver el sitio en local
-
-1. Clona el repositorio:
-   
-   https://github.com/anayanasly961-blip/Examen-html.git
-   
-2. Abre index.html en el navegador. No necesita realizar instalación.
-
 ## Autor
+
+Santiago Valencia Agredo
+ADSO 3408813
+SENA - Cauca
+Diciembre 2026

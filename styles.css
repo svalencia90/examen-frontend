@@ -7,8 +7,8 @@
   --secundario: #1E88E5; /* botones yu banners */
   --azul-hover:  #1565C0; /* color hover botones */
   --fondo:       #F5F7FA; /* fondo general */
-  --blanco:      #FFFFFF; 
-  --texto:       #212121; /* texto principal */
+  --blanco:      #FFFFFF; /* Texto fondos oscuros */
+  --texto:       #212121; /* texto fondos claros */
   --acento:     #ffff00; /* acento */
   --gris:        #6B7280; /* texto secundario */
   --ancho-max: 1150px; /* un poco menos del valor standar que es 1200px */
