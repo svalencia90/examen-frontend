@@ -21,7 +21,7 @@ tecnofix-examen/
 ├── index.html        Inicio:banner, destacados y video
 ├── servicios.html    Tabla de servicios y precios (5 servicios)
 ├── productos.html    Tarjetas de productos (6)
-├── 
+├── nosotros.html     Quiénes somos, misión y visión
 ├── contacto.html     Datos del taller y formulario
 ├── css/
 │   └── estilos.css   Única hoja de estilos
@@ -32,7 +32,7 @@ tecnofix-examen/
 │   └── promocion.mp4 Video promocional
 └── readme.md
 
-nosotros.html     Quiénes somos, misión y visión
+
 
 ## Vistas
 
