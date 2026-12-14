@@ -5,29 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"/>
     <title>TecnoFix</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
+
   <body>
+
+    <!--Header con Marca, eslogan y botones de inicio sesión y registro-->
     <header class="header">
       <div>
         <h1>TecnoFix</h1>
         <p>Soluciones tecnológicas a su alcance</p>
       </div>
 
-      <div class="header-btn">
-        <button class="btn btn-login">Iniciar sesión</button>
-        <button class="btn btn-sign">Registrarse</button>
+      <div class="header-botones">
+        <button class="btn btn-iniciar">Iniciar sesión</button>
+        <button class="btn btn-registrarse">Registrarse</button>
       </div>
     </header>
 
+    <!--Barra de navegación con 5 enlaces en total-->
     <nav class="navbar">
       <ul>
-        <li><a href="index.html">Inicio</a></li>
+        <li><a href="index.html" class="activo">Inicio</a></li>
         <li><a href="servicios.html">Servicios</a></li>
         <li><a href="productos.html">Productos</a></li>
         <li><a href="nosotros.html">Nosotros</a></li>
@@ -35,69 +36,86 @@
       </ul>
     </nav>
 
+    <!--Contenedor principal con 3 secciones-->
     <main class="main">
+
       <!--Banner de bienvenida-->
       <section class="hero">
-        <img src="images/panoramica.jpg" alt="bienvenida" />
-        <h2>Bienvenidos a TecnoFix</h2>
+        <img class="hero-img" src="images/panoramica.jpg" alt="bienvenida" />
+        <h2 class="hero-texto">Bienvenidos a TecnoFix</h2>
       </section>
 
-      <section class="video">
-        <h3>Conoce nuestra empresa</h3>
+      <!--Sección con video promocional-->
+      <section class="video-contenedor">
+        <h3 class="subtitulo">Conoce nuestros servicios</h3>
         <figure>
-          <video width="640" height="360" controls>
-            <source
-              src="https://www.youtube.com/watch?v=jA-SVa6wjg0"
-              type="video/mp4"
-            />
-          </video>
-          <figcaption>Video promocional TecnoFix</figcaption>
+          <iframe 
+            class="video-iframe"
+            width="1100"
+            height="600"
+            src="https://www.youtube.com/embed/tg27W5Kq-uY"
+            title="IPHONE 13"
+            frameborder="0"
+            allow="
+              autoplay;
+              clipboard-write;
+              encrypted-media;
+              gyroscope;
+              picture-in-picture;
+              web-share;
+            "
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+          <figcaption>Visita nuestro canal en YouTube @TecnoFix</figcaption>
         </figure>
       </section>
     </main>
 
+    <!--Sección de servicios destacados - 3 tarjetas-->
     <section>
-      <h3 className="subtitulo">Servicios destacados</h3>
 
-      <div className="tarjetas-grid">
+      <h3 class="subtitulo">Servicios destacados</h3>
 
-        <article className="tarjeta">
-          <img class="tarjeta-img"  src="images/productos.jpg" alt="productos" />
-          <div class="tarjeta-info">
+      <div class="tarjeta-contenedor">
+
+        <div class="tarjeta">
+          <img src="images/productos.jpg" alt="Productos"/>
             <h4>Servicio técnico</h4>
             <p>Revisamos su celular o computador con garantía</p>
-          </div>
-        </article>
-
-        <article className="tarjeta">
-          <img class="tarjeta-img" src="images/realidad-virtual.jpg" alt="realidad virtual" />
-          <div class="tarjeta-info"></div>
-            <h4>Importaciones tecnológicas</h4>
-            <p>Contamos con insumos tecnológicos exclusivos</p>
-           </div>
-        </article>
-
-        <article className="tarjeta">
-        <img class="tarjeta-img"  src="images/sonido.jpg" alt="audifonos" />
-         <div class="tarjeta-info">
-            <h4>Asesoría especializada</h4>
-            <p>Nuestro personal capacitado te asesorará en tus compras</p>
-          </div>
-        </article>
-
         </div>
+
+        <div class="tarjeta">
+          <img src="images/realidad-virtual.jpg" alt="realidad virtual"/>
+          <h4>Importaciones tecnológicas</h4>
+          <p>Contamos con insumos tecnológicos exclusivos</p>
+        </div>
+
+        <div class="tarjeta">
+          <img src="images/sonido.jpg" alt="audifonos" />
+          <h4>Asesoría especializada</h4>
+          <p>Nuestro personal capacitado te asesorará en tus compras</p>
+        </div>
+
+      </div>
 
     </section>
 
-    
+    <!--Footer con información de contacto-->
     <footer class="pie">
+
       <div class="pie-contacto">
         <h3>Contáctanos:</h3>
         <p>Whatsapp: 314 847 3285</p>
         <p>Dirección: Centro Comercial Campanario - Local 30</p>
         <p>Popayán, Colombia</p>
+      </div>
+      
+      <div class="pie-derechos">
         <p>&copy; TecnoFix 2026</p>
       </div>
+      
     </footer>
+    
   </body>
 </html>
