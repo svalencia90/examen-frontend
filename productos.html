@@ -5,79 +5,87 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"/>
     <title>TecnoFix</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+
+    <!--Header con Marca, eslogan y botones de inicio sesión y registro-->
     <header class="header">
       <div>
         <h1>TecnoFix</h1>
         <p>Soluciones tecnológicas a su alcance</p>
       </div>
 
-      <div class="header-btn">
-        <button class="btn btn-login">Iniciar sesión</button>
-        <button class="btn btn-sign">Registrarse</button>
+      <div class="header-botones">
+        <button class="btn btn-iniciar">Iniciar sesión</button>
+        <button class="btn btn-registrarse">Registrarse</button>
       </div>
     </header>
 
+    <!--Barra de navegación con 5 enlaces en total-->
     <nav class="navbar">
       <ul>
         <li><a href="index.html">Inicio</a></li>
         <li><a href="servicios.html">Servicios</a></li>
-        <li><a href="productos.html">Productos</a></li>
+        <li><a href="productos.html" class="activo">Productos</a></li>
         <li><a href="nosotros.html">Nosotros</a></li>
         <li><a href="contacto.html">Contacto</a></li>
       </ul>
     </nav>
 
-    <main>
+    <!--Contenedor principal con 3 tarjetas-->
+    <main class="main">
 
-        <section>
+      <section>
 
-            <article>
-                <h2 class="titulo-productos">Productos exclusivos</h2>
-                <div class="productos">
-                    <div class="producto">
-                        <img src="images/productos.jpg" alt="Portátil" />
-                        <h3>Portátil Lenovo</h3>
-                        <p>Portátil Lenovo con procesador Intel Core i7, 16GB de RAM y 256GB SSD.</p>
-                        <p class="precio">Precio: $2.700.000</p>
-                    </div>
+        <h2 class="titulo-pagina">Productos exclusivos</h2>
 
-                    <div class="producto">
-                        <img src="images/realidad-virtual.jpg" alt="Gafas VR" />
-                        <h3>Gafas de Realidad Virtual</h3>
-                        <p>Gafas de realidad virtual con pantalla de alta resolución y sensores de movimiento.</p>
-                        <p class="precio">Precio: $1.000.000</p>
-                    </div>
+        <div class="tarjetas-productos">
 
-                    <div class="producto">
-                        <img src="images/sonido.jpg" alt="Audifonos" />
-                        <h3>Audifonos JBL</h3>
-                        <p>Audifonos JBL con cancelación de ruido y calidad de sonido premium.</p>
-                        <p class="precio">Precio: $400.000</p>
-                    </div>
-                </div>
+          <div class="tarjeta">
+            <img src="images/productos.jpg" alt="Portátil" />
+            <h4>Portátil Lenovo</h4>
+            <p class="producto-info">Portátil Lenovo con procesador Intel Core i7, 16GB de RAM y 256GB SSD.</p>
+            <p class="precio">Precio: $2.700.000</p>
+          </div>
 
-            </article>
+          <div class="tarjeta">
+            <img src="images/realidad-virtual.jpg" alt="Gafas VR" />
+            <h4>Gafas de Realidad Virtual</h4>
+            <p class="producto-info">Gafas de realidad virtual con pantalla de alta resolución y sensores de movimiento.</p>
+            <p class="precio">Precio: $1.000.000</p>
+          </div>
 
+          <div class="tarjeta">
+            <img src="images/sonido.jpg" alt="Audifonos" />
+            <h4>Audifonos JBL</h4>
+            <p class="producto-info">Audifonos JBL con cancelación de ruido y calidad de sonido premium.</p>
+            <p class="precio">Precio: $400.000</p>
+          </div>
 
-        </section>
+        </div>
+
+      </section>
+
     </main>
 
-    <footer class="pie">
+
+<footer class="pie">
+
       <div class="pie-contacto">
         <h3>Contáctanos:</h3>
         <p>Whatsapp: 314 847 3285</p>
         <p>Dirección: Centro Comercial Campanario - Local 30</p>
         <p>Popayán, Colombia</p>
+      </div>
+      
+      <div class="pie-derechos">
         <p>&copy; TecnoFix 2026</p>
       </div>
+      
     </footer>
+    
   </body>
 </html>
