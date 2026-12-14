@@ -5,71 +5,115 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"/>
     <title>TecnoFix</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+
+    <!--Header con Marca, eslogan y botones de inicio sesión y registro-->
     <header class="header">
       <div>
         <h1>TecnoFix</h1>
         <p>Soluciones tecnológicas a su alcance</p>
       </div>
 
-      <div class="header-btn">
-        <button class="btn btn-login">Iniciar sesión</button>
-        <button class="btn btn-sign">Registrarse</button>
+      <div class="header-botones">
+        <button class="btn btn-iniciar">Iniciar sesión</button>
+        <button class="btn btn-registrarse">Registrarse</button>
       </div>
     </header>
 
+    <!--Barra de navegación con 5 enlaces en total-->
     <nav class="navbar">
       <ul>
+        <li><a href="index.html">Inicio</a></li>
         <li><a href="servicios.html">Servicios</a></li>
         <li><a href="productos.html">Productos</a></li>
         <li><a href="nosotros.html">Nosotros</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="contacto.html" class="activo">Contacto</a></li>
       </ul>
     </nav>
 
-    <main>
-      <form action="">
-        <label for="name">Nombre completo</label>
-        <input type="text" required placeholder="Escriba su nombre completo" />
+    <main class="main">
 
-        <label for="email">Correo electrónico</label>
-        <input type="email" required placeholder="correo@gmail.com" />
+      <h2 class="titulo-pagina">Contáctanos</h2>
+      <p> Escríbenos tus preguntas, quejas o sugerencias.</p>
 
-        <label for="tel">Celular</label>
-        <input type="tel" required placeholder="300 123 4567" />
+      <!-- Contenedor de información y formulario -->
+      <section class="seccion">
+        <div class="contacto-contenedor">
 
-        <label for="servicio">Servicio</label>
-        <select name="" id="">
-          <option value=""> - Seleccione un servicio -</option>
-          <option value="">Servicio técnico celular</option>
-          <option value="">Mantenimiento computador</option>
-          <option value="">Reparación tablet</option>
-          <option value="">Asesoría especializada</option>
-          <option value="">Importación de productos</option>
-        </select>
+          <!-- Información de la tienda -->          
+          <aside class="contacto-info">
+            <h3 class="contacto-subtitulo">Nuestra tienda</h3>
+            <address>
+              <p>Centro Comercial Campanario - Local 30</p>
+              <p>Popayán, Colombia</p>
+              <p>WhatsApp: <a class="acento" href="tel:+573148473285">314 847 3285</a></p>
+              <p>Correo electrónico: <a class="acento" href="mailto:info@tecnofix.com">info@tecnofix.com</a></p>
+            </address>
+            <h4>Horarios:</h4>
+            <p>Lunes a Viernes: 8 a.m. - 8 p.m. <br> Sábados y Domingos: 9 a.m. - 9 p.m.</p>
+            <p></p>
+          </aside>
+        
+          <!-- Formulario de contacto -->
+          <form action="" method="post" class="formulario-contacto">
+            <label for="name">Nombre completo</label>
+            <input type="text" id="name" name="name" required placeholder="Escriba su nombre completo" />
 
-        <label for="text">Descripción</label>
-        <textarea name="" id=""></textarea>
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" required placeholder="correo@gmail.com" />
 
-        <label for=""></label>
-      </form>
+            <label for="tel">Celular</label>
+            <input type="tel" id="tel" name="tel" required placeholder="300 123 4567" />
+
+            <!-- Opciones desplegables -->
+            <label for="servicio">Servicio</label>
+            <select name="servicio" id="servicio" required>
+              <option value=""> - Seleccione un servicio -</option>
+              <option value="servicio-tecnico-celular">Servicio técnico celular</option>
+              <option value="mantenimiento-computador">Mantenimiento computador</option>
+              <option value="reparacion-tablet">Reparación tablet</option>
+              <option value="asesoria-especializada">Asesoría especializada</option>
+              <option value="importacion-productos">Importación de productos</option>
+            </select>
+
+            <label for="text">Descripción</label>
+            <textarea name="descripcion" id="text" required></textarea>
+
+            <div class="botones-contacto">
+              
+              <button type="submit" class="btn btn-enviar">Enviar mensaje</button>
+              
+              <button type="reset" class="btn btn-reset">Limpiar formulario</button>  
+
+            </div>
+            
+          </form>
+
+        </div>
+      </section>
     </main>
 
-    <footer class="pie">
+
+  <!--Footer con información de contacto-->
+   <footer class="pie">
+
       <div class="pie-contacto">
         <h3>Contáctanos:</h3>
         <p>Whatsapp: 314 847 3285</p>
         <p>Dirección: Centro Comercial Campanario - Local 30</p>
         <p>Popayán, Colombia</p>
+      </div>
+      
+      <div class="pie-derechos">
         <p>&copy; TecnoFix 2026</p>
       </div>
+      
     </footer>
+
+    
   </body>
 </html>
