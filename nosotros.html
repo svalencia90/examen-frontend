@@ -5,53 +5,55 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"/>
     <title>TecnoFix</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+
+
+    <!--Header con Marca, eslogan y botones de inicio sesión y registro-->
     <header class="header">
       <div>
         <h1>TecnoFix</h1>
         <p>Soluciones tecnológicas a su alcance</p>
       </div>
 
-      <div class="header-btn">
-        <button class="btn btn-login">Iniciar sesión</button>
-        <button class="btn btn-sign">Registrarse</button>
+      <div class="header-botones">
+        <button class="btn btn-iniciar">Iniciar sesión</button>
+        <button class="btn btn-registrarse">Registrarse</button>
       </div>
     </header>
 
+    <!--Barra de navegación con 5 enlaces en total-->
     <nav class="navbar">
       <ul>
         <li><a href="index.html">Inicio</a></li>
         <li><a href="servicios.html">Servicios</a></li>
         <li><a href="productos.html">Productos</a></li>
-        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="nosotros.html" class="activo">Nosotros</a></li>
         <li><a href="contacto.html">Contacto</a></li>
       </ul>
     </nav>
 
-
+    
     <main>
 
+        <!--Contenedor con 3 artículos-->
         <section class="nosotros">
 
             <article class="nosotros-tarjeta">
-                <h4 class="titulo-nosotros">¿Quiénes somos?</h4>
+                <h3 class="titulo-nosotros">¿Quiénes somos?</h3>
                 <p>Somos una empresa dedicada a proporcionar soluciones tecnológicas de calidad. Nuestro equipo de expertos está comprometido con ofrecer servicios de calidad y productos innovadores que satisfagan las necesidades de nuestros clientes.</p>
             </article>
 
             <article class="nosotros-tarjeta">
-                <h4 class="titulo-nosotros">Misión</h4>
+                <h3 class="titulo-nosotros">Misión</h3>
                 <p>Nuestra misión es ser la empresa líder en soluciones tecnológicas, proporcionando servicios de excelencia y productos innovadores que impulsen el crecimiento y la eficiencia de nuestros clientes.</p>
             </article>
 
             <article class="nosotros-tarjeta">
-                <h4 class="titulo-nosotros">Visión</h4>
+                <h3 class="titulo-nosotros">Visión</h3>
                 <p>Nuestra visión es ser la empresa más reconocida en soluciones tecnológicas, siendo reconocidos por nuestra innovación, calidad y compromiso con nuestros clientes.</p>
             </article>
 
@@ -61,14 +63,21 @@
 
     </main>
 
-    <footer class="pie">
+
+   <footer class="pie">
+
       <div class="pie-contacto">
         <h3>Contáctanos:</h3>
         <p>Whatsapp: 314 847 3285</p>
         <p>Dirección: Centro Comercial Campanario - Local 30</p>
         <p>Popayán, Colombia</p>
+      </div>
+      
+      <div class="pie-derechos">
         <p>&copy; TecnoFix 2026</p>
       </div>
+      
     </footer>
+
   </body>
 </html>
